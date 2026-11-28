@@ -95,22 +95,20 @@ export function SettingsModal({
               <button
                 type="button"
                 onClick={() => onChangeTheme("dark")}
-                className={`flex items-center justify-center gap-2 rounded-xl border py-2 text-sm font-medium transition ${
-                  theme === "dark"
+                className={`flex items-center justify-center gap-2 rounded-xl border py-2 text-sm font-medium transition ${theme === "dark"
                     ? "border-indigo-500 bg-indigo-500/15 text-indigo-500"
                     : "border-zinc-300 text-zinc-700 dark:border-zinc-700 dark:text-zinc-300"
-                }`}
+                  }`}
               >
                 <Moon className="h-4 w-4" /> Dark Mode
               </button>
               <button
                 type="button"
                 onClick={() => onChangeTheme("light")}
-                className={`flex items-center justify-center gap-2 rounded-xl border py-2 text-sm font-medium transition ${
-                  theme === "light"
+                className={`flex items-center justify-center gap-2 rounded-xl border py-2 text-sm font-medium transition ${theme === "light"
                     ? "border-indigo-500 bg-indigo-500/15 text-indigo-600"
                     : "border-zinc-300 text-zinc-700 dark:border-zinc-700 dark:text-zinc-300"
-                }`}
+                  }`}
               >
                 <Sun className="h-4 w-4" /> Light Mode
               </button>
