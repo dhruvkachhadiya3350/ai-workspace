@@ -1,0 +1,15 @@
+﻿{
+    "messages": [
+        {
+            "role": "user",
+            "content": [
+                {
+                    "text": "Hello, respond with a short greeting."
+                }
+            ]
+        }
+    ],
+    "inferenceConfig": {
+        "maxTokens": 100
+    }
+}
